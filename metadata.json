@@ -1,0 +1,6 @@
+{
+  "name": "স্বাদবেলা — Food Delivery",
+  "description": "আধুনিক ফুড ডেলিভারি প্ল্যাটফর্ম: কাস্টমার অর্ডারিং, রেস্টুরেন্ট পার্টনার, ডেলিভারি পার্টনার ও অ্যাডমিন প্যানেল একসাথে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
